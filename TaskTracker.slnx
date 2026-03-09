@@ -1,0 +1,17 @@
+<Solution>
+  <Folder Name="/ApplicationService/">
+    <Project Path="../../../../../../Documents/projects/learning/c#/TaskTracker/TaskTracker.ApplicationService/TaskTracker.ApplicationService.csproj" Id="438eafab-abf9-4820-9e57-fcd8f6e1c8d9" />
+  </Folder>
+  <Folder Name="/Contracts/">
+    <Project Path="../../../../../../Documents/projects/learning/c#/TaskTracker/TaskTracker.Contracts/TaskTracker.Contracts.vbproj" Id="b771c1f6-b444-4a1f-ba61-95084adbea94" />
+  </Folder>
+  <Folder Name="/Domain/">
+    <Project Path="../../../../../../Documents/projects/learning/c#/TaskTracker/TaskTracker.Domain/TaskTracker.Domain.csproj" Id="3531d268-4c43-4768-8cc1-fc3cae85aebb" />
+  </Folder>
+  <Folder Name="/Infrastructure/">
+    <Project Path="../../../../../../Documents/projects/learning/c#/TaskTracker/TaskTracker.Infrastructure/TaskTracker.Infrastructure.csproj" Id="ee4106d0-bc64-46dd-96e1-23fb1e84d406" />
+  </Folder>
+  <Folder Name="/Presentation/">
+    <Project Path="../../../../../../Documents/projects/learning/c#/TaskTracker/TaskTracker.API/TaskTracker.API.csproj" Id="016bd3f3-f2f1-4464-b398-35f94d79f27c" />
+  </Folder>
+</Solution>
